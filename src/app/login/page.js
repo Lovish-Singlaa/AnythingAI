@@ -85,7 +85,7 @@ export default function LoginPage() {
                         <MessageBanner message={error} variant="error" />
                         <MessageBanner message={success} variant="success" />
 
-                        <button className="btn-primary w-full" type="submit" disabled={isLoading}>
+                        <button className="btn-primary w-full cursor-pointer" type="submit" disabled={isLoading}>
                             {isLoading ? "Signing in..." : "Sign in"}
                         </button>
                     </form>

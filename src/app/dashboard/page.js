@@ -166,7 +166,7 @@ export default function DashboardPage() {
                     <Link className="btn-ghost" href="/">
                         Home
                     </Link>
-                    <button className="btn-primary" type="button" onClick={handleLogout}>
+                    <button className="btn-primary cursor-pointer" type="button" onClick={handleLogout}>
                         Log out
                     </button>
                 </div>
@@ -204,7 +204,7 @@ export default function DashboardPage() {
                                 ))}
                             </select>
                         </div>
-                        <button className="btn-primary w-full" type="submit" disabled={isLoading}>
+                        <button className="btn-primary w-full cursor-pointer" type="submit" disabled={isLoading}>
                             {isLoading ? "Creating..." : "Create task"}
                         </button>
                     </form>
@@ -245,10 +245,10 @@ export default function DashboardPage() {
                                             ))}
                                         </select>
                                         <div className="flex flex-wrap gap-3">
-                                            <button className="btn-primary" type="button" onClick={saveEdit}>
+                                            <button className="btn-primary cursor-pointer" type="button" onClick={saveEdit}>
                                                 Save
                                             </button>
-                                            <button className="btn-ghost" type="button" onClick={cancelEdit}>
+                                            <button className="btn-ghost cursor-pointer" type="button" onClick={cancelEdit}>
                                                 Cancel
                                             </button>
                                         </div>
@@ -268,14 +268,14 @@ export default function DashboardPage() {
                                         ) : null}
                                         <div className="flex flex-wrap gap-3">
                                             <button
-                                                className="btn-ghost"
+                                                className="btn-ghost cursor-pointer"
                                                 type="button"
                                                 onClick={() => startEdit(task)}
                                             >
                                                 Edit
                                             </button>
                                             <button
-                                                className="btn-ghost"
+                                                className="btn-ghost cursor-pointer"
                                                 type="button"
                                                 onClick={() => deleteTask(task._id)}
                                             >

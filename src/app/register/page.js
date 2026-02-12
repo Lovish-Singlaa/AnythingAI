@@ -113,7 +113,7 @@ export default function RegisterPage() {
                         <MessageBanner message={error} variant="error" />
                         <MessageBanner message={success} variant="success" />
 
-                        <button className="btn-primary w-full" type="submit" disabled={isLoading}>
+                        <button className="btn-primary w-full cursor-pointer" type="submit" disabled={isLoading}>
                             {isLoading ? "Creating..." : "Create account"}
                         </button>
                     </form>
